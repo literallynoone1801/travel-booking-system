@@ -1,0 +1,4 @@
+Destination: Goa
+Travel date: 15-12-26
+Passenger name: Aadya Tomar
+Ticket price: 4500
